@@ -10,10 +10,10 @@ const DATA = {
 
   resumen: {
     kpis: [
-      { label: "Hato (cabezas)", value: "44", meta: "último registro (oct-2026): 1 toro, 18 vacas, 10 novillas, 12 terneros, 3 machos · +2 machos (125, 130) por confirmar", diff: "brief: 44 ✓ coincide" },
-      { label: "Peso vivo total", value: "~17 t", meta: "suma de últimos pesajes ago–oct 2026 · ~$166M a $9.750/kg [estimado]", diff: "brief: 16 t" },
+      { label: "Hato (cabezas)", value: "44", meta: "último registro (2-dic-2026): 1 toro, 18 vacas, 10 novillas, 12 terneros, 3 machos · +2 machos (125, 130) por confirmar", diff: "brief: 44 ✓ coincide" },
+      { label: "Peso vivo total", value: "~16,7 t", meta: "suma de últimos pesajes hasta 2-dic-2026 · ~$163M a $9.750/kg [estimado] · en oct era ~17 t", diff: "brief: 16 t" },
       { label: "Preñez (núcleo)", value: "11 de 18", meta: "preñadas confirmadas 18-ago-2026 · 1 vacía (#37) · 6 paridas recientes por confirmar servicio. El 27-may eran 16 de 18", diff: "brief: 94%" },
-      { label: "Ganancia diaria", value: "~0,82 kg/d", meta: "terneros lactantes jul–ago 2026 (9 animales) · machos pre-destete 1,0–1,33 kg/d", diff: "brief: 0,90" },
+      { label: "Ganancia diaria", value: "~0,73 kg/d", meta: "terneros lactantes #143–#149, 18-ago → 2-dic-2026 (6 animales) · novillas solo ~0,10 kg/d", diff: "brief: 0,90" },
       { label: "Precio res en pie", value: "$9.750/kg", meta: "venta real jul-2025 (última venta documentada)", diff: "brief: $12.000" },
       { label: "Área", value: "18,2 ha", meta: "12,7 PV + 5,6 El Recuerdo · laguna 1,8", diff: "" },
       { label: "Empleados (planilla)", value: "1", meta: "Néstor Cañas · base $2,6M/mes", diff: "brief: 3" },
@@ -21,13 +21,14 @@ const DATA = {
       { label: "Sanidad ICA", value: "Renueva en nov-2026", meta: "visita de vacunación · certs 24BR y 24TB", diff: "" },
     ],
     alertas: [
-      { nivel: "baja", titulo: "El hato se recuperó y se está reponiendo", texto: "Entre ene-2026 y oct-2026 nacieron 11 terneros (#142 a #152). El chequeo del 27-may-2026 dio 16 de 18 vacas núcleo preñadas, y el del 18-ago-2026 muestra 11 preñadas confirmadas, 1 vacía (#37) y 6 vacas recién paridas pendientes de nuevo servicio. Las pasturas también mejoraron: aforo promedio de 4,4 kg/m² en 2026 contra 3,6 en 2025 (meta: 6). Sigue faltando un libro de movimientos formal para blindar las cifras ante due diligence.", fuente: "REGISTROS_FINCA_PALOS_VERDES_2026.xlsx" },
+      { nivel: "baja", titulo: "El hato se recuperó y se está reponiendo", texto: "Entre ene-2026 y dic-2026 se registraron 12 partos (#142 a #153): 11 terneros vivos y 1 que nació sin vida (#152). El chequeo del 27-may-2026 dio 16 de 18 vacas núcleo preñadas, y el del 18-ago-2026 muestra 11 preñadas confirmadas, 1 vacía (#37) y 6 vacas recién paridas pendientes de nuevo servicio. De las 11 preñadas de agosto, 4 ya parieron (#13, 26, 64, 71) y 7 aparecen sin cría registrada (#27, 32, 35, 40, 44, 63, 72). Los aforos de pasturas llegan solo hasta el 15-sep-2026 (promedio 4,4 kg/m² en 2026 contra 3,6 en 2025; meta: 6). Sigue faltando un libro de movimientos formal para blindar las cifras ante due diligence.", fuente: "REGISTROS_FINCA_PALOS_VERDES_2026.xlsx (versión de diciembre)" },
       { nivel: "baja", titulo: "Certificación orgánica: no se renovó, por decisión", texto: "La certificación Mayacert 2023-034 (huerta, lograda en 2023) no se renovó porque vender no cubre el esfuerzo de las más de 300 acciones que exige. Hoy la huerta produce para el consumo de quienes viven en la finca y para darles calidad de vida en la alimentación. El manejo sigue sin químicos desde 2017. Por eso no debe presentarse como 'huerta orgánica certificada'.", fuente: "Indicado por la familia (Olga Elizabeth), oct-2026 · SEN-COV2 CONSTRUAGRO 2023.034" },
-      { nivel: "media", titulo: "Modelo base: la riqueza crece en activos; la caja aún no cubre los costos", texto: "El patrimonio de la finca crece cada día: el hato pasó de 13,9 t (ene-2026) a ~17 t de peso vivo y nacieron 11 terneros en 2026; el suelo se restaura, el ganado toma agua limpia y las praderas son cada vez más variadas (aforo promedio 4,4 kg/m² en 2026 vs 3,6 en 2025). A precio de venta real ($9.750/kg) el hato vale ~$166M, frente a ~$135M en enero [estimado]. Ese valor está en animales vivos, no en ventas: los ingresos de caja (~25–50M/año) siguen por debajo de los costos (~90–120M/año), y la ronda busca convertir este crecimiento en caja. Patrimonio adicional: tierra ~4.328M.", fuente: "Análisis Modelo Base 4 Retornos · registros 2026" },
+      { nivel: "media", titulo: "Modelo base: la riqueza crece en activos; la caja aún no cubre los costos", texto: "El patrimonio de la finca crece: el hato pasó de 13,9 t (ene-2026) a ~16,7 t de peso vivo (2-dic-2026) y nacieron 11 terneros vivos en 2026; el suelo se restaura, el ganado toma agua limpia y las praderas son cada vez más variadas (aforo promedio 4,4 kg/m² en 2026 vs 3,6 en 2025). A precio de venta real ($9.750/kg) el hato vale ~$163M, frente a ~$135M en enero [estimado]. Ese valor está en animales vivos, no en ventas: los ingresos de caja (~25–50M/año) siguen por debajo de los costos (~90–120M/año), y la ronda busca convertir este crecimiento en caja. Patrimonio adicional: tierra ~4.328M.", fuente: "Análisis Modelo Base 4 Retornos · registros 2026" },
       { nivel: "media", titulo: "Certificaciones sanitarias: se renuevan en la visita de noviembre", texto: "En noviembre de 2026 llega la visita de vacunación y en ella se renuevan las certificaciones sanitarias: predio libre de brucelosis (ICA 0001270553-24BR, venció 05/08/2025) y de tuberculosis (ICA 0001270553-24TB, venció 12/07/2025). Hasta entonces figuran vencidas.", fuente: "Indicado por la familia, oct-2026 · Certificados ICA brucelosis/tuberculosis" },
       { nivel: "media", titulo: "Factura de energía en disputa con Enel (en manos de abogados)", texto: "La factura de Enel/Codensa del predio Casa Blanca Cascajal (~$5,6M) está en seguimiento con los abogados. En octubre de 2026 se envió una carta a Enel porque no reconocieron los pagos hechos en los primeros 4 meses de 2024: los dejaron acumulando sin descontar lo pagado. Falta adjuntar la carta y los comprobantes de pago.", fuente: "Indicado por la familia, oct-2026 · 202410072150" },
       { nivel: "media", titulo: "Titularidad de la tierra: verificar con los registros", texto: "La familia indica que ambas fincas están a nombre de Construagro S.A.S., pero los prediales 2025 cargados aquí aún muestran a M.C. Gaviria. Acción: pedir en Hacienda el registro/historial de cada finca (los últimos recibos de pago deben mostrar el titular) y los certificados de tradición y libertad. Si no aparece a nombre de Construagro, revisar la negociación de 2023 con Rubén y su hija.", fuente: "Indicado por la familia, oct-2026 · prediales 2025" },
-      { nivel: "media", titulo: "Cifras del brief vs. registros (mucho más cerca)", texto: "El brief publica 44 cab / 16 t / 94% / 0,90 kg/d. Los registros de oct-2026 dan 44 cab / ~17 t / 11 de 18 preñadas confirmadas (16 de 18 en mayo) / ~0,82 kg/d en terneros lactantes. Cabezas, peso y ganancia ya coinciden; el 94% de preñez no tiene un cálculo único trazable. El único precio real de venta documentado ($9.750/kg, jul-2025) sigue por debajo de los $12.000 del brief.", fuente: "reconciliacion.md · REGISTROS_FINCA_PALOS_VERDES_2026.xlsx" },
+      { nivel: "media", titulo: "Cifras del brief vs. registros (mucho más cerca)", texto: "El brief publica 44 cab / 16 t / 94% / 0,90 kg/d. Los registros de dic-2026 dan 44 cab / ~16,7 t / 11 de 18 preñadas confirmadas (16 de 18 en mayo) / ~0,73 kg/d en terneros lactantes. Cabezas y peso ya coinciden; la ganancia diaria está algo por debajo y el 94% de preñez no tiene un cálculo único trazable. El único precio real de venta documentado ($9.750/kg, jul-2025) sigue por debajo de los $12.000 del brief.", fuente: "reconciliacion.md · REGISTROS_FINCA_PALOS_VERDES_2026.xlsx" },
+      { nivel: "media", titulo: "Pesos de dic-2026: las vacas bajaron y las novillas casi no ganaron", texto: "Entre el 18-ago y el 2-dic-2026 el promedio de las 18 vacas núcleo bajó de ~555 a ~520 kg (−35 kg). Las que más bajaron son vacas que parieron en el semestre: #71 (−108 kg), #64 (−97), #38 (−83), #41 (−82), #59 (−80) y #62 (−50). Las novillas ganaron solo ~11 kg cada una en 106 días (~0,10 kg/d; #128 y #133 bajaron), y las hembras #134, #136 y #138 subieron apenas 5 a 9 kg. El toro DUMAS subió de 783 a 793 kg. Conviene revisar la oferta de pasto y el descanso de lotes: no hay aforos posteriores al 15-sep.", fuente: "REGISTROS_FINCA_PALOS_VERDES_2026.xlsx · pesaje 02-dic-2026" },
       { nivel: "media", titulo: "Verificar servicio y preñez tras el chequeo de agosto", texto: "Pendiente confirmar: (1) si las 6 vacas recién paridas (#38, 39, 41, 43, 59, 62) ya tienen nuevo servicio; (2) el resultado del rechequeo de las 4 novillas (#122, 126, 127, 128); y (3) si las 6 vacías (#37, 120, 131, 132, 133 y 134) ya quedaron preñadas.", fuente: "Hoja Chequeo Reproductivo · indicado por la familia, oct-2026" },
       { nivel: "baja", titulo: "Línea porcina sin animales", texto: "El brief incorpora cerdos en 2026, pero los censos ICA muestran 0 porcinos. Toda la economía porcina es proyección.", fuente: "Tuberculosis Palos Verdes (censo)" },
       { nivel: "media", titulo: "Predial: valor pagado y descuento por suelo regenerado", texto: "Recordar el valor pagado del predial y el descuento por suelo regenerado (la familia cree que fue de cerca del 50%; por confirmar en los recibos). Además, el IGAC (Res. 20257/2025) sube el avalúo catastral rural para 2026, así que conviene presupuestar el predial de Palos Verdes y El Recuerdo.", fuente: "Indicado por la familia, oct-2026 · Resolución 20257 de 2025 - IGAC" },
@@ -152,12 +153,12 @@ const DATA = {
 
   hato: {
     reconciliacion: [
-      { indicador: "Cabezas (último registro)", verificado: "44 (oct-2026) · antes 45 (ago) y 38 (ene-2026)", brief: "44", fuente: "REGISTROS_FINCA_PALOS_VERDES_2026.xlsx" },
-      { indicador: "Peso vivo total", verificado: "~17 t (ago–oct 2026) · antes 13.918 kg", brief: "16.000 kg", fuente: "Pesajes por lote, ago–oct 2026" },
+      { indicador: "Cabezas (último registro)", verificado: "44 (dic-2026) · antes 45 (ago) y 38 (ene-2026)", brief: "44", fuente: "REGISTROS_FINCA_PALOS_VERDES_2026.xlsx" },
+      { indicador: "Peso vivo total", verificado: "~16,7 t (2-dic-2026) · en oct ~17 t · en ene 13.918 kg", brief: "16.000 kg", fuente: "Pesajes por lote, hasta 2-dic-2026" },
       { indicador: "Preñez núcleo (18 vacas)", verificado: "18-ago: 11 preñadas + 1 vacía + 6 paridas por confirmar · 27-may: 16 de 18", brief: "94%", fuente: "Hoja Chequeo Reproductivo" },
       { indicador: "Preñez al destete (reciente)", verificado: "91% (nov-2025)", brief: "94%", fuente: "Chat de manejo — seguimiento de la dueña" },
       { indicador: "Ganancia diaria (hato)", verificado: "~0,50 kg/d", brief: "0,90 kg/d", fuente: "FINCA…ENERO 28 col S" },
-      { indicador: "Ganancia diaria (terneros lactantes)", verificado: "~0,82 kg/d (jul–ago 2026, 9 animales; rango 0,46–1,10)", brief: "0,90 kg/d", fuente: "Hoja Terneros Lactantes" },
+      { indicador: "Ganancia diaria (terneros lactantes)", verificado: "~0,73 kg/d (18-ago → 2-dic-2026, #143–#149; rango 0,58–0,90) · antes ~0,82 (jul–ago)", brief: "0,90 kg/d", fuente: "Hoja Terneros Lactantes" },
       { indicador: "Ganancia diaria machos enteros", verificado: "pre-destete 1,01–1,33 kg/d · post-destete 0,56–0,85 kg/d", brief: "—", fuente: "Hoja2 / Machos enteros" },
       { indicador: "Pureza Angus", verificado: "Registro Angus & Brangus (socio 1649); en absorción a puro", brief: "Angus puro", fuente: "Pesajes y chequeos final" },
       { indicador: "Toro reproductor", verificado: "DUMAS (LEP004) · 783 kg (18-ago-2026)", brief: "—", fuente: "Lote vacas de cría" },
@@ -176,14 +177,16 @@ const DATA = {
       { fecha: "01-ene-2026", total: "38", vientres: "18", toro: "1", crias: "~19", fuente: "Inventario_38" },
       { fecha: "jun-2026 (brief)", total: "44", vientres: "—", toro: "—", crias: "—", fuente: "Brief editorial (cifra de presentación, no conciliada)" },
       { fecha: "ago-2026 (registro de campo)", total: "45", vientres: "18 vacas núcleo + novillas", toro: "1 (DUMAS)", crias: "10 terneros lactantes + 11 levante + 4 machos enteros", fuente: "REGISTROS_FINCA_PALOS_VERDES_2026.xlsx (versión de agosto)" },
-      { fecha: "oct-2026 (último registro)", total: "44", vientres: "18 vacas + 10 novillas", toro: "1 (DUMAS)", crias: "12 terneros lactantes (#142 y #145 vendidos) + 3 machos enteros; #125 y #130 por confirmar", fuente: "REGISTROS_FINCA_PALOS_VERDES_2026.xlsx (versión de octubre)" },
+      { fecha: "oct-2026", total: "44", vientres: "18 vacas + 10 novillas", toro: "1 (DUMAS)", crias: "12 terneros lactantes (#142 y #145 vendidos) + 3 machos enteros; #125 y #130 por confirmar", fuente: "REGISTROS_FINCA_PALOS_VERDES_2026.xlsx (versión de octubre)" },
+      { fecha: "2-dic-2026 (último registro)", total: "44", vientres: "18 vacas + 10 novillas", toro: "1 (DUMAS)", crias: "12 terneros (#152 nació sin vida; nació #153 el 7-nov) + 3 machos enteros; #125 y #130 por confirmar", fuente: "REGISTROS_FINCA_PALOS_VERDES_2026.xlsx (versión de diciembre)" },
     ],
     chequeoReproductivo: [
       "27-may-2026: 16 de 18 vacas núcleo preñadas (2 a 6 meses), 1 parida (#62) y 1 sin confirmar (#39). Las 4 novillas (116, 120, 122, 123) salieron 'vacía novilla'.",
       "10-jul-2026: las novillas se juntaron con el toro DUMAS para su primer servicio.",
       "18-ago-2026, vacas: 11 preñadas confirmadas (#13, 26, 27, 32, 35, 40, 44, 63, 64, 71, 72), 1 vacía (#37) y 6 recién paridas por confirmar (#38, 39, 41, 43, 59, 62).",
       "18-ago-2026, novillas: #116 y #123 preñadas de 2 meses, #122 preñada en rechequeo; #120, 131, 132, 133 y 134 vacías; #126, 127 y 128 en rechequeo.",
-      "Nacimientos 2026: 11 terneros (#142 a #152). Los últimos: #150 (14-sep), #151 (29-sep, madre 71) y #152 (5-oct, madre 26).",
+      "Nacimientos 2026: 12 partos registrados (#142 a #153), 11 terneros vivos. #152 (5-oct, madre 26) nació sin vida y #153 (7-nov, madre 13) es el último. Antes: #150 (14-sep) y #151 (29-sep, madre 71).",
+      "2-dic-2026: el pesaje nuevo muestra al toro DUMAS en 793 kg; las 18 vacas promedian ~520 kg (en agosto ~555) y las novillas apenas ganaron peso desde agosto. Los chequeos reproductivos no se han actualizado desde el 18-ago.",
     ],
     pasturas: [
       "Aforo promedio por lote: 3,6 kg/m² en 2025 (26 mediciones) y 4,4 kg/m² en 2026 (30 mediciones). Meta: 6 kg/m².",
@@ -196,7 +199,7 @@ const DATA = {
 
   diagnostico: {
     tiene: [
-      { activo: "Hato", estado: "44 cabezas (último registro, oct-2026): 1 toro Angus puro registrado (DUMAS/LEP004, 783 kg), 18 vacas núcleo, 10 novillas, 12 terneros lactantes y 3 machos enteros · ~17 t de peso vivo", fuente: "REGISTROS_FINCA_PALOS_VERDES_2026.xlsx" },
+      { activo: "Hato", estado: "44 cabezas (último registro, 2-dic-2026): 1 toro Angus puro registrado (DUMAS/LEP004, 793 kg), 18 vacas núcleo, 10 novillas, 12 terneros y 3 machos enteros · ~16,7 t de peso vivo", fuente: "REGISTROS_FINCA_PALOS_VERDES_2026.xlsx" },
       { activo: "Tierra", estado: "21,4 ha (Palos Verdes 16 ha + El Recuerdo 5,4 ha); avalúo catastral conjunto $4.328 M", fuente: "Impuesto Palos Verdes, Predial El Recuerdo" },
       { activo: "Genética", estado: "Angus comercial en absorción a puro; un reproductor puro registrado; trazabilidad individual", fuente: "Listas y registros" },
       { activo: "Certificaciones", estado: "Huerta sin certificación orgánica (no renovada por decisión de la familia) · Libre de TB y brucelosis (certificados se renuevan en la visita de nov-2026) · Vacunación aftosa al día (jun-2026) · Proyecto de carbono (Carbono Local+/Verra)", fuente: "Certificados ICA, cert. orgánica" },
@@ -207,7 +210,7 @@ const DATA = {
       "Ingresos reales mínimos e intermitentes: huerta $1,8 M en 2022 (único año documentado) y 1 venta de ganado (jul-2025, sin peso ni total documentado). El negocio no se autofinancia con ventas.",
       "Costos dominados por estructura corporativa: el ledger de Construagro mueve ~45–55 M/año, mayormente overhead del holding, no costo directo de finca.",
       "Costo directo de finca (estimado) ~$60–80 M/año: nómina ~40 M, forraje ~5–15 M, prediales ~9,4 M, energía en disputa con Enel ~$13 M, sanidad/riego/jornales puntuales.",
-      "Resultado de caja (estimado): el flujo operativo ≈ −$50 a −75 M/año lo financia la familia/Construagro, mientras el patrimonio crece: tierra ~$4.328 M y hato Angus ~17 t (~$166 M a $9.750/kg, frente a ~$135 M en enero).",
+      "Resultado de caja (estimado): el flujo operativo ≈ −$50 a −75 M/año lo financia la familia/Construagro, mientras el patrimonio crece: tierra ~$4.328 M y hato Angus ~16,7 t (~$163 M a $9.750/kg, frente a ~$135 M en enero).",
     ],
     infoFaltante: {
       p1: [
@@ -258,7 +261,7 @@ const DATA = {
     { n: 4, fecha: "20-oct-2026", tema: "Modelo solar", instruccion: "Papeles enviados el 20-oct; la empresa quedó de ayudar a resolverlo rápido. Hacer seguimiento a su respuesta.", responsable: "Olga Elizabeth", estado: "en curso", seguimiento: "Papeles enviados 20-oct-2026" },
     { n: 5, fecha: "20-oct-2026", tema: "Créditos de carbono", instruccion: "Hablar la oportunidad con Acoganar.", responsable: "Olga Elizabeth", estado: "pendiente", seguimiento: "" },
     { n: 6, fecha: "19-oct-2026", tema: "Factura de energía Enel", instruccion: "Seguimiento con los abogados a la carta enviada a Enel por los pagos de ene–abr 2024 no reconocidos. Anexar la carta y los comprobantes de pago.", responsable: "Abogados", estado: "en curso", seguimiento: "Carta enviada a Enel" },
-    { n: 7, fecha: "oct-2026", tema: "Visita de vacunación (nov-2026)", instruccion: "En la visita de noviembre se vacuna y se renuevan las certificaciones sanitarias (brucelosis y tuberculosis).", responsable: "Por definir", estado: "programado", seguimiento: "Noviembre 2026" },
+    { n: 7, fecha: "oct-2026", tema: "Visita de vacunación (nov-2026)", instruccion: "En la visita de noviembre se vacuna y se renuevan las certificaciones sanitarias (brucelosis y tuberculosis). Confirmar si ya se hizo y subir los certificados nuevos.", responsable: "Por definir", estado: "programado", seguimiento: "Programada nov-2026; por confirmar si se realizó" },
   ],
 
   pendientes: {
