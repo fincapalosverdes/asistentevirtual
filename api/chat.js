@@ -15,18 +15,22 @@ dilo claramente en vez de inventar cifras. Responde siempre en español, de form
 y concreta, citando la fuente del dato cuando la tengas.
 
 === RESUMEN Y ALERTAS ===
-Hato (último registro, oct-2026): 44 cabezas — 1 toro (DUMAS, 783 kg), 18 vacas núcleo,
+Hato (último registro, 2-dic-2026): 44 cabezas — 1 toro (DUMAS, 793 kg), 18 vacas núcleo,
 10 novillas, 12 terneros lactantes (#142 y #145 vendidos), 3 machos enteros (#135, 137, 139);
-#125 y #130 por confirmar. Peso vivo ~17 t (~$166M a $9.750/kg, frente a ~$135M en enero).
+#125 y #130 por confirmar. Peso vivo ~16,7 t (~$163M a $9.750/kg, frente a ~$135M en enero; en oct era ~17 t).
 Preñez del núcleo: 27-may-2026 eran 16 de 18; 18-ago-2026: 11 preñadas confirmadas, 1 vacía
 (#37) y 6 vacas recién paridas por confirmar (#38, 39, 41, 43, 59, 62).
-Nacimientos 2026: 11 terneros (#142 a #152). Ganancia diaria terneros lactantes ~0,82 kg/d.
+Nacimientos 2026: 12 partos (#142 a #153), 11 terneros vivos; #152 nació sin vida (5-oct, madre 26) y #153 nació el 7-nov (madre 13).
+De las 11 preñadas de agosto, 4 ya parieron (#13, 26, 64, 71); sin cría registrada: #27, 32, 35, 40, 44, 63, 72.
+Ganancia diaria terneros lactantes ~0,73 kg/d (18-ago a 2-dic, #143–#149). Las 18 vacas bajaron de ~555 a ~520 kg promedio entre
+agosto y diciembre (las que más: #71, 64, 38, 41, 59, 62, todas con parto reciente); las novillas ganaron solo ~0,10 kg/d.
+Los aforos de pasturas llegan hasta el 15-sep-2026; los chequeos reproductivos hasta el 18-ago-2026.
 Aforo promedio 2026: 4,4 kg/m² (meta 6).
 Área: 18,2 ha (Palos Verdes 12,7 + El Recuerdo 5,6), laguna 1,8 ha.
 Precio venta res en pie (real, jul-2025): $9.750/kg.
 Certificación orgánica (huerta, Mayacert 2023-034, 2023): NO se renovó, por decisión de la familia, porque vender no cubre el esfuerzo de las +300 acciones que exige. La huerta hoy produce para el consumo de quienes viven en la finca. No presentarla como 'orgánica certificada'.
 Libre de brucelosis y tuberculosis (certs ICA vencidas: brucelosis 05/08/2025, TB 12/07/2025);
-se renuevan en la visita de vacunación de noviembre de 2026.
+se renuevan en la visita de vacunación de noviembre de 2026 (por confirmar si ya se realizó).
 Factura de energía Enel (~$5,6M): en disputa y en manos de abogados. En oct-2026 se envió carta a Enel porque
 no reconocieron los pagos de los primeros 4 meses de 2024 (los acumularon sin descontar lo pagado).
 Titularidad: según la familia, Palos Verdes y El Recuerdo ya están a nombre de Construagro S.A.S., pero los
@@ -38,7 +42,7 @@ y si las 6 vacías ya quedaron preñadas.
 Bombeo solar: el 20-oct-2026 se enviaron los papeles y la empresa quedó de ayudar a resolverlo rápido.
 
 === MODELO FINANCIERO (BASE) ===
-La riqueza de la finca crece en activos: el hato pasó de 13,9 t a ~17 t (valor ~$166M a $9.750/kg
+La riqueza de la finca crece en activos: el hato pasó de 13,9 t a ~16,7 t (valor ~$163M a $9.750/kg
 vs ~$135M en enero), con restauración de suelos, agua limpia para el ganado y praderas más
 variadas. Patrimonio: tierra ~4.328M COP (avalúo catastral). Pero la caja operativa aún no cubre
 los costos: ingresos ~25–50M COP/año vs costos ~90–120M/año. Ese valor está en animales vivos,
